@@ -1,0 +1,94 @@
+
+table{
+    width: 100%;
+    height: 100vh;
+    margin: 0%;
+}
+
+td{
+    width: 5.5%;
+    height: 11.1%;
+    text-align: center;
+    
+}
+
+H1{
+    text-align: center;
+    font-family: cursive;
+    font-size: 300%;
+    font-style: italic
+}
+
+#espaço{
+    height: 5vh;
+}
+
+#divisao{
+    height: 2vh;
+}
+
+div{
+    text-align: left;
+}
+
+.naometais{
+    background-color: #fcb2ae;  
+}
+.metaisA{
+    background-color: #ffcb75;
+}
+.metaisAT{
+    background-color: #f7ebb3;
+}
+.metaisT{
+    background-color: #ffc5d3;
+}
+.outrosM{
+   background-color: #c9a0dc;
+}
+.semimetais{
+    background-color: #b3ebf2;
+}
+.halogenios{
+    background-color: #c0e9df;
+}
+.gasesN{
+    background-color: #d9dada ;
+}
+.lantanideos{
+    background-color:#898989 ;
+}
+.actinidios{
+    background-color: #566457 ;
+}
+ 
+.nm{
+    background-color: #fcb2ae;
+}
+.ma{
+    background-color: #ffcb75;
+}
+.mat{
+    background-color: #f7ebb3;
+}
+.mt{
+    background-color: #ffc5d3;
+}
+.om{
+   background-color: #c9a0dc;
+}
+.sm{
+    background-color: #b3ebf2;
+}
+.h{
+    background-color: #c0e9df;
+}
+.gn{
+    background-color: #d9dada ;
+}
+.l{
+    background-color:#898989 ;
+}
+.a{
+    background-color: #566457 ;
+}
